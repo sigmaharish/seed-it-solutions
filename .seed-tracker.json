@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "lastSynced": "2026-12-16T10:37:58.840Z",
+  "problems": {
+    "Q0.1": {
+      "questionId": "Q0.1",
+      "title": "Print Formatted Welcome Message",
+      "slug": "basic-level-0-datatypes-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T10:37:58.840Z"
+    }
+  },
+  "projects": {}
+}
