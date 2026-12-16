@@ -1,37 +1,30 @@
 # SEED-IT Problem Solving Portfolio
 
-Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seed-it.com).
+Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seedit.site).
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-1%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
-
-## Progress by Level
-
-| Level / Track | Solved Problems | Categories Covered |
-| :--- | :---: | :--- |
-| **Level 1** | 1 | Math |
+![Total Solved](https://img.shields.io/badge/Solved-2%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 1 solution
+- **CODE**: 1 solution
+- **C**: 1 solution
 
 ## Recent Activity
 
-| Date | Problem | Level | Category | Difficulty | Languages | Solution |
+| Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
+| 2026-12-16 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) | Level 1 | General | `Easy` | c | [View](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) |
+| 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
-## Problem Index by Level & Category
+## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (1 Problem)</b></summary>
+<summary><b>Level 1 (2 Problems)</b></summary>
 
-#### Math (1)
-
-- [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (java)
+- [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · code
+- [Q0.7 — Print Float with 3 Decimals](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) `Easy` · c
 
 </details>
 
----
-*Maintained automatically by SEED-IT GitHub Sync.*
