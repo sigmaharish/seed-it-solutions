@@ -240,8 +240,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.35-check-divisibility-by-3",
       "lastSolvedAt": "2026-12-18T17:29:25.883Z"
+    },
+    "Q0.44": {
+      "questionId": "Q0.44",
+      "title": "Valid Triangle by Three Sides",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides",
+      "lastSolvedAt": "2026-12-18T17:29:36.843Z"
     }
   },
   "projects": {},
-  "lastSynced": "2026-12-18T17:29:25.883Z"
+  "lastSynced": "2026-12-18T17:29:36.843Z"
 }
