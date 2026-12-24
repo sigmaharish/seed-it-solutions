@@ -331,8 +331,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
       "lastSolvedAt": "2026-12-22T14:54:44.860Z"
+    },
+    "Q0.268": {
+      "questionId": "Q0.268",
+      "title": "Swap First and Last Words in Sentence",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
+      "lastSolvedAt": "2026-12-24T15:52:56.396Z"
     }
   },
   "projects": {},
-  "lastSynced": "2026-12-22T14:54:44.860Z"
+  "lastSynced": "2026-12-24T15:52:56.396Z"
 }
