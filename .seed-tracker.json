@@ -344,8 +344,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
       "lastSolvedAt": "2026-12-24T15:52:56.396Z"
+    },
+    "Q0.181": {
+      "questionId": "Q0.181",
+      "title": "Check Palindrome Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
+      "lastSolvedAt": "2026-12-25T15:39:04.129Z"
     }
   },
   "projects": {},
-  "lastSynced": "2026-12-24T15:52:56.396Z"
+  "lastSynced": "2026-12-25T15:39:04.130Z"
 }
